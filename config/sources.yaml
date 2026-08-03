@@ -1,0 +1,12 @@
+# config/sources.yaml
+# Source definitions for the ingestion pipeline.
+# Adding or changing a source later = editing THIS file, not the code.
+# (Greenhouse and Lever will slot in as their own top-level blocks here later.)
+
+adzuna:
+  country: in            # Adzuna country code — India
+  results_per_page: 50   # jobs per API page (50 is Adzuna's max)
+  max_pages: 3           # pages to pull per query — bounded so we don't hammer the API
+  queries:               # the roles we search for; each is a separate search
+    - "data analyst"
+    - "data engineer"
